@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cuestionario de marca ERREMAC</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Cuestionario de identidad de marca preparado por Somos Bro para ERREMAC.">
+<meta property="og:title" content="ERREMAC · Cuestionario de marca">
+<meta property="og:description" content="16 preguntas para construir una marca con peso. Preparado por Somos Bro.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a070c">
+<link rel="icon" href="https://somosbro.cl/assets/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: identidad Somos Bro, oscuro y cercano; directo y en tuteo
+   IDEA: un brief con la firma de la agencia, donde cada respuesta sube la "recuperación"
+   PICTURE: medidor de recuperación con el degradado Somos Bro
+   COLOUR and TYPE: fondo #0a070c, degradado amarillo-naranja-magenta-azul; Poppins + Inter
+   LAYOUT: logo, cabecera con medidor, formulario en una columna, envío al final */
+:root{color-scheme:dark;
+--bg:#0a070c;--card:#110a14;--card2:#170d1c;--ink:#fff;--mut:#b9b3c2;--mut2:#6e6a78;
+--line:#ffffff14;--line2:#ffffff2e;--mag:#d00a5f;--yel:#f8ac08;--blue:#206ea6;--pur:#491c4b;
+--grad:linear-gradient(110deg,#f8ac08 0%,#e47204 30%,#d00a5f 60%,#206ea6 100%)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:-20% -10% auto auto;width:70vw;height:70vw;max-width:900px;max-height:900px;background:radial-gradient(closest-side,#d00a5f33,#491c4b22 55%,transparent);pointer-events:none;z-index:-1}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:760px;margin:0 auto}
+header.band{border-bottom:1px solid var(--line);padding-bottom:32px}
+.logo{display:flex;align-items:center;gap:12px;margin:0 0 clamp(28px,4vw,44px);color:var(--mut);font-size:14px}
+.logo img{height:44px;width:auto;display:block}
+.logo .x{color:var(--mut2)}
+.logo strong{color:var(--ink);font:700 15px Poppins,sans-serif;letter-spacing:.02em}
+.top{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:28px;align-items:center}
+h1{font:800 clamp(32px,5vw,50px)/1.05 Poppins,sans-serif;margin:0 0 14px;text-wrap:balance;letter-spacing:-.02em}
+.gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{margin:0;color:var(--mut);max-width:60ch}
+.gauge{position:relative;aspect-ratio:1}
+.gauge svg{width:100%;height:100%}
+.gv{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.gv b{font:800 44px/1 Poppins,sans-serif}
+.gv span{font-size:13px;color:var(--mut)}
+section.q{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px);margin:0 0 18px}
+h2{font:700 23px/1.2 Poppins,sans-serif;margin:0 0 4px}
+.sub{color:var(--mut);margin:0 0 20px;font-size:15px}
+.f{margin:0 0 22px}.f:last-child{margin:0}
+label.t,legend{display:block;font-weight:600;margin:0 0 9px;padding:0}
+fieldset{border:0;margin:0 0 22px;padding:0}fieldset:last-child{margin:0}
+.h{display:block;font-weight:400;color:var(--mut);font-size:14px;margin-top:2px}
+input[type=text],textarea{width:100%;font:16px/1.45 Inter,sans-serif;color:var(--ink);background:var(--card2);border:1px solid var(--line2);border-radius:12px;padding:12px 14px;min-height:48px;transition:border-color .15s}
+input[type=text]:focus,textarea:focus{border-color:var(--mag);outline:none}
+textarea{min-height:100px;resize:vertical}
+input:focus-visible,textarea:focus-visible,button:focus-visible,.ch input:focus-visible+span,input[type=range]:focus-visible,summary:focus-visible{outline:2px solid var(--yel);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.ch{position:relative}
+.ch input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.ch span{display:flex;align-items:center;min-height:44px;padding:9px 16px;border:1px solid var(--line2);border-radius:999px;background:var(--card2);font-size:15px;cursor:pointer;transition:background .15s,border-color .15s}
+.ch span:hover{border-color:#ffffff55}
+.ch input:checked+span{background:linear-gradient(var(--card2),var(--card2)) padding-box,var(--grad) border-box;border:1px solid transparent;box-shadow:inset 0 0 0 40px #d00a5f22;font-weight:600}
+.sl{display:grid;grid-template-columns:7.5em minmax(0,1fr) 7.5em;gap:12px;align-items:center;margin:0 0 14px;font-size:14px;color:var(--mut)}
+.sl span:last-child{text-align:right}
+input[type=range]{width:100%;accent-color:var(--mag);height:44px}
+.end{background:linear-gradient(var(--card2),var(--card2)) padding-box,var(--grad) border-box;border:1px solid transparent}
+pre{white-space:pre-wrap;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:16px;font:14px/1.5 Inter,sans-serif;max-height:340px;overflow:auto;margin:0 0 14px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+button{font:600 16px Poppins,sans-serif;min-height:48px;padding:0 26px;border-radius:999px;border:0;background:var(--grad);color:#fff;cursor:pointer;transition:transform .15s,filter .15s}
+button:hover{filter:brightness(1.08);transform:translateY(-1px)}
+button.g{background:transparent;color:var(--ink);border:1px solid var(--line2)}
+.ok{font-size:14px;color:var(--mut)}
+.note{font-size:13px;color:var(--mut2);text-align:center;margin:10px 0 0}
+button[disabled]{opacity:.6;cursor:wait;transform:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+details{margin-top:16px;color:var(--mut)}summary{cursor:pointer;font-size:14px;min-height:44px;display:flex;align-items:center}
+.thanks{display:none;text-align:center;padding:clamp(40px,8vw,90px) 16px}
+.thanks h2{font-size:clamp(30px,5vw,44px);margin-bottom:12px}
+.thanks p{color:var(--mut);max-width:46ch;margin:0 auto}
+body.sent #frm{display:none}body.sent .thanks{display:block}body.sent .gauge circle#arc{stroke-dashoffset:0!important}
+@media(max-width:600px){.top{grid-template-columns:1fr}.gauge{width:170px;justify-self:center;order:-1}.sl{grid-template-columns:1fr 1fr}.sl input{grid-column:1/-1;grid-row:2}.logo img{height:36px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+ <div class="logo"><img src="https://somosbro.cl/assets/logo-somosbro-white.png" alt="Somos Bro" onerror="this.outerHTML='<strong class=&quot;gt&quot; style=&quot;font-size:20px&quot;>Somos Bro</strong>'"><span class="x">×</span><strong>ERREMAC</strong></div>
+</div><div class="wrap top">
+ <div>
+  <h1>Cuestionario de marca <span class="gt">ERREMAC</span></h1>
+  <p class="lead">Son 16 preguntas y toman unos 12 minutos. No hay respuestas correctas: mientras más honesto seas, mejor apuntamos el logo. Tus respuestas se guardan en este navegador mientras avanzas, así que puedes parar y volver.</p>
+ </div>
+ <div class="gauge" aria-label="Avance del cuestionario">
+  <svg viewBox="0 0 200 200" aria-hidden="true">
+   <circle cx="100" cy="100" r="82" fill="none" stroke="var(--line)" stroke-width="14"/>
+   <defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8ac08"/><stop offset=".35" stop-color="#e47204"/><stop offset=".65" stop-color="#d00a5f"/><stop offset="1" stop-color="#206ea6"/></linearGradient></defs>
+   <circle id="arc" cx="100" cy="100" r="82" fill="none" stroke="url(#gg)" stroke-width="14" stroke-linecap="round" stroke-dasharray="515.2" stroke-dashoffset="515.2" transform="rotate(-90 100 100)" style="transition:stroke-dashoffset .5s ease"/>
+  </svg>
+  <div class="gv"><b id="pct">0%</b><span>de recuperación</span></div>
+ </div>
+</div></header>
+
+<main class="band"><form class="wrap" id="frm" autocomplete="off">
+
+<section class="q">
+ <h2>Quién responde</h2>
+ <p class="sub">Para saber de quién es cada respuesta si contestan los dos socios.</p>
+ <div class="f"><label class="t" for="nombre">Tu nombre y cargo</label><input type="text" id="nombre" name="nombre"></div>
+</section>
+
+<section class="q">
+ <h2>1. La empresa</h2>
+ <p class="sub">Lo que hace ERREMAC y para quién.</p>
+ <div class="f"><label class="t" for="q1">¿Cómo le explicarías a alguien qué hace ERREMAC en una sola frase?</label><textarea id="q1" name="q1"></textarea></div>
+ <fieldset><legend>¿Quién va a contratar a ERREMAC?<span class="h">Puedes marcar varias.</span></legend><div class="chips" data-n="q2" data-multi>
+  <label class="ch"><input type="checkbox" value="Gran minería"><span>Gran minería</span></label>
+  <label class="ch"><input type="checkbox" value="Mediana minería"><span>Mediana minería</span></label>
+  <label class="ch"><input type="checkbox" value="Pequeña minería"><span>Pequeña minería</span></label>
+  <label class="ch"><input type="checkbox" value="Inversionistas / dueños de yacimientos"><span>Inversionistas o dueños de yacimientos</span></label>
+ </div></fieldset>
+ <div class="f"><label class="t" for="q3">¿Qué los hace distintos de otras empresas que operan plantas?<span class="h">Experiencia, tecnología, resultados, forma de trabajar… lo que de verdad pese al momento de que los elijan.</span></label><textarea id="q3" name="q3"></textarea></div>
+ <div class="f"><label class="t" for="q4">Si ERREMAC fuera una persona, ¿qué 3 palabras la describirían?</label><input type="text" id="q4" name="q4"></div>
+</section>
+
+<section class="q">
+ <h2>2. Nombre y concepto</h2>
+ <p class="sub">ERREMAC viene de Errázuriz y Mancilla y además suena a Rmax, la recuperación máxima de un mineral. Esa coincidencia nos puede dar mucho juego.</p>
+ <fieldset><legend>¿Cómo debería verse el nombre en el logo?</legend><div class="chips" data-n="q5">
+  <label class="ch"><input type="radio" name="r5" value="Solo RMAC"><span>Solo RMAC</span></label>
+  <label class="ch"><input type="radio" name="r5" value="RMAC grande con ERREMAC pequeño"><span>RMAC grande con ERREMAC pequeño</span></label>
+  <label class="ch"><input type="radio" name="r5" value="ERREMAC completo"><span>ERREMAC completo</span></label>
+  <label class="ch"><input type="radio" name="r5" value="Abierto a propuestas"><span>Abierto a propuestas</span></label>
+ </div></fieldset>
+ <fieldset><legend>¿Quieres que el logo haga un guiño al concepto Rmax (recuperación máxima)?</legend><div class="chips" data-n="q6">
+  <label class="ch"><input type="radio" name="r6" value="Sí, que se note claramente"><span>Sí, que se note claramente</span></label>
+  <label class="ch"><input type="radio" name="r6" value="Sutil, que lo capte quien es del rubro"><span>Sutil, que lo capte quien es del rubro</span></label>
+  <label class="ch"><input type="radio" name="r6" value="No, prefiero que sea solo la sigla"><span>No, prefiero solo la sigla</span></label>
+ </div></fieldset>
+ <fieldset><legend>¿Ya revisaron si RMAC o ERREMAC están disponibles para registrar en INAPI?</legend><div class="chips" data-n="q7">
+  <label class="ch"><input type="radio" name="r7" value="Sí, está disponible"><span>Sí, está disponible</span></label>
+  <label class="ch"><input type="radio" name="r7" value="Sí, y hay marcas parecidas"><span>Sí, y hay marcas parecidas</span></label>
+  <label class="ch"><input type="radio" name="r7" value="No lo hemos revisado"><span>No lo hemos revisado</span></label>
+ </div></fieldset>
+</section>
+
+<section class="q">
+ <h2>3. Personalidad visual</h2>
+ <p class="sub">Mueve cada barra hacia donde sientes que debería estar la marca.</p>
+ <div id="sliders"></div>
+ <div class="f"><label class="t" for="q9">Mencionaron SGS y BHP. ¿Qué es lo que les gusta de esas marcas? ¿Hay otras que admiren, de minería o de cualquier rubro?</label><textarea id="q9" name="q9"></textarea></div>
+</section>
+
+<section class="q">
+ <h2>4. Forma y color</h2>
+ <fieldset><legend>¿Qué tipo de logo imaginas?</legend><div class="chips" data-n="q10">
+  <label class="ch"><input type="radio" name="r10" value="Solo letras (tipográfico)"><span>Solo letras</span></label>
+  <label class="ch"><input type="radio" name="r10" value="Letras + símbolo"><span>Letras + símbolo</span></label>
+  <label class="ch"><input type="radio" name="r10" value="Monograma que funcione solo"><span>Monograma que funcione solo</span></label>
+  <label class="ch"><input type="radio" name="r10" value="Abierto a propuestas"><span>Abierto a propuestas</span></label>
+ </div></fieldset>
+ <fieldset><legend>¿El oro debería aparecer en el color del logo?</legend><div class="chips" data-n="q11">
+  <label class="ch"><input type="radio" name="r11" value="Sí, como protagonista"><span>Sí, como protagonista</span></label>
+  <label class="ch"><input type="radio" name="r11" value="Solo como acento"><span>Solo como acento</span></label>
+  <label class="ch"><input type="radio" name="r11" value="No, prefiero evitar lo obvio"><span>No, prefiero evitar lo obvio</span></label>
+  <label class="ch"><input type="radio" name="r11" value="No sé"><span>No sé</span></label>
+ </div></fieldset>
+ <div class="f"><label class="t" for="q12">¿Hay colores que quieras usar sí o sí, o que no quieras ver por ningún motivo?</label><input type="text" id="q12" name="q12"></div>
+ <div class="f"><label class="t" for="q13">¿Qué NO debería transmitir el logo?<span class="h">Por ejemplo: que se vea como empresa chica, demasiado moderno, genérico, frío…</span></label><textarea id="q13" name="q13"></textarea></div>
+</section>
+
+<section class="q">
+ <h2>5. Uso y plazos</h2>
+ <fieldset><legend>¿Dónde se va a usar el logo?<span class="h">Marca todas las que apliquen. Esto define si tiene que funcionar bordado, pequeño o en un solo color.</span></legend><div class="chips" data-n="q14" data-multi>
+  <label class="ch"><input type="checkbox" value="Ropa de trabajo / EPP bordado"><span>Ropa de trabajo / EPP bordado</span></label>
+  <label class="ch"><input type="checkbox" value="Cascos"><span>Cascos</span></label>
+  <label class="ch"><input type="checkbox" value="Camionetas"><span>Camionetas</span></label>
+  <label class="ch"><input type="checkbox" value="Señalética de planta"><span>Señalética de planta</span></label>
+  <label class="ch"><input type="checkbox" value="Presentaciones"><span>Presentaciones</span></label>
+  <label class="ch"><input type="checkbox" value="Informes técnicos"><span>Informes técnicos</span></label>
+  <label class="ch"><input type="checkbox" value="Sitio web"><span>Sitio web</span></label>
+  <label class="ch"><input type="checkbox" value="LinkedIn"><span>LinkedIn</span></label>
+ </div></fieldset>
+ <div class="f"><label class="t" for="q15">¿Para cuándo necesitas el logo y quién toma la decisión final?</label><input type="text" id="q15" name="q15"></div>
+ <div class="f"><label class="t" for="q16">¿Algo más que debamos saber?</label><textarea id="q16" name="q16"></textarea></div>
+</section>
+
+<section class="q end">
+ <h2>Listo, solo falta enviarlo</h2>
+ <p class="sub">Revisa que esté todo y presiona enviar. Las respuestas nos llegan directo al equipo.</p>
+ <div class="hp" aria-hidden="true"><label>No llenar<input type="text" id="web" tabindex="-1" autocomplete="off"></label></div>
+ <div class="btns"><button type="button" id="send">Enviar respuestas</button><button type="button" class="g" id="clear">Borrar y empezar de nuevo</button><span class="ok" id="msg" role="status"></span></div>
+ <details><summary>Ver o copiar mis respuestas</summary><pre id="out"></pre><div class="btns"><button type="button" class="g" id="copy">Copiar respuestas</button></div></details>
+</section>
+<p class="note">Cuestionario preparado por Somos Bro para ERREMAC.</p>
+</form>
+<div class="wrap thanks" role="status">
+ <h2>¡Gracias! Recibimos tus respuestas.</h2>
+ <p>Con esto empezamos a darle forma a la marca de ERREMAC. Te contactaremos pronto con los primeros caminos creativos.</p>
+ <p style="margin-top:22px;font-size:14px">Equipo Somos Bro · contacto@somosbro.cl · somosbro.cl</p>
+</div></main>
+
+<script>
+{
+// Pega aquí la URL de tu Apps Script (Implementar > Aplicación web)
+const ENDPOINT='https://script.google.com/macros/s/AKfycbzYgsQvspKoRBmStXbv1PLDs14dNUqxY0jcWazc0EFmGxDMcLR-gPnWmel8ltyb-rfKRg/exec';
+const CLIENTE='ERREMAC';
+const SL=[["s1","Clásico","Moderno"],["s2","Robusto, industrial","Refinado, liviano"],["s3","Sobrio","Llamativo"],["s4","Tradicional","Tecnológico"],["s5","Cercano","Imponente"]];
+const box=document.getElementById('sliders');
+box.innerHTML=SL.map(([id,a,b])=>`<div class="sl"><span>${a}</span><input type="range" id="${id}" min="1" max="7" value="4" aria-label="${a} a ${b}"><span>${b}</span></div>`).join('');
+const frm=document.getElementById('frm'),out=document.getElementById('out'),msg=document.getElementById('msg');
+const TXT=[["nombre","Quién responde"],["q1","1. Qué hace ERREMAC en una frase"],["q2","2. Quién contrata a ERREMAC"],["q3","3. Diferenciador"],["q4","4. 3 palabras"],["q5","5. Nombre en el logo"],["q6","6. Guiño a Rmax"],["q7","7. Registro INAPI"],["q8","8. Personalidad (1 a 7)"],["q9","9. Referencias (SGS, BHP, otras)"],["q10","10. Tipo de logo"],["q11","11. Oro en el color"],["q12","12. Colores sí / no"],["q13","13. Qué NO debe transmitir"],["q14","14. Dónde se usará"],["q15","15. Plazo y quién decide"],["q16","16. Comentarios"]];
+const val=k=>{
+ const g=frm.querySelector(`[data-n="${k}"]`);
+ if(g)return [...g.querySelectorAll('input:checked')].map(i=>i.value).join(', ');
+ if(k==='q8')return SL.some(([id])=>document.getElementById(id).dataset.t)?SL.map(([id,a,b])=>`${a} ↔ ${b}: ${document.getElementById(id).value}`).join(' | '):'';
+ const e=document.getElementById(k);return e?e.value.trim():'';
+};
+const save=()=>{
+ const d={};TXT.forEach(([k])=>{if(k!=='q8')d[k]=val(k)});
+ SL.forEach(([id])=>{const e=document.getElementById(id);d[id]=e.value;d[id+'t']=e.dataset.t||''});
+ try{localStorage.setItem('erremac-brief',JSON.stringify(d))}catch(e){}
+};
+const load=()=>{
+ let d;try{d=JSON.parse(localStorage.getItem('erremac-brief')||'null')}catch(e){}
+ if(!d)return;
+ TXT.forEach(([k])=>{
+  if(!d[k])return;const g=frm.querySelector(`[data-n="${k}"]`);
+  if(g){const vs=d[k].split(', ');g.querySelectorAll('input').forEach(i=>i.checked=vs.includes(i.value))}
+  else{const e=document.getElementById(k);if(e)e.value=d[k]}
+ });
+ SL.forEach(([id])=>{const e=document.getElementById(id);if(d[id])e.value=d[id];if(d[id+'t'])e.dataset.t='1'});
+};
+const render=()=>{
+ const done=TXT.filter(([k])=>val(k)).length;
+ const p=Math.round(done/TXT.length*100);
+ document.getElementById('pct').textContent=p+'%';
+ document.getElementById('arc').style.strokeDashoffset=515.2*(1-p/100);
+ out.textContent='CUESTIONARIO DE MARCA ERREMAC\n\n'+TXT.map(([k,l])=>`${l}:\n${val(k)||'(sin respuesta)'}`).join('\n\n');
+};
+frm.addEventListener('input',e=>{if(e.target.type==='range')e.target.dataset.t='1';save();render()});
+frm.addEventListener('submit',e=>e.preventDefault());
+document.getElementById('copy').addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText(out.textContent);msg.textContent='Copiado. Ahora pégalo en tu correo o WhatsApp.'}
+ catch(e){const r=document.createRange();r.selectNodeContents(out);const s=getSelection();s.removeAllRanges();s.addRange(r);msg.textContent='Texto seleccionado: cópialo con Ctrl+C o Cmd+C.'}
+});
+const sendBtn=document.getElementById('send');
+sendBtn.addEventListener('click',async()=>{
+ if(document.getElementById('web').value)return;
+ if(!val('nombre')){msg.textContent='Escribe tu nombre al inicio para saber quién responde.';document.getElementById('nombre').focus();return}
+ sendBtn.disabled=true;sendBtn.textContent='Enviando…';msg.textContent='';
+ const respuestas={};TXT.forEach(([k,l])=>respuestas[l]=val(k)||'');
+ try{
+  const r=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({cliente:CLIENTE,respuestas})});
+  const j=await r.json();
+  if(!j.ok)throw new Error(j.error||'error');
+  try{localStorage.removeItem('erremac-brief')}catch(e){}
+  document.body.classList.add('sent');document.getElementById('pct').textContent='100%';scrollTo({top:0,behavior:'smooth'});
+ }catch(e){
+  sendBtn.disabled=false;sendBtn.textContent='Enviar respuestas';
+  msg.textContent='No pudimos enviarlo. Abre "Ver o copiar mis respuestas" y mándalas a contacto@somosbro.cl.';
+ }
+});
+let arm=false;
+document.getElementById('clear').addEventListener('click',e=>{
+ if(!arm){arm=true;e.target.textContent='¿Seguro? Toca otra vez';setTimeout(()=>{arm=false;e.target.textContent='Borrar y empezar de nuevo'},3000);return}
+ frm.reset();SL.forEach(([id])=>delete document.getElementById(id).dataset.t);
+ try{localStorage.removeItem('erremac-brief')}catch(err){}
+ arm=false;e.target.textContent='Borrar y empezar de nuevo';msg.textContent='';render();
+});
+load();render();
+}
+</script>
+</body>
+</html>
