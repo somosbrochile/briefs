@@ -215,16 +215,16 @@ const val=k=>{
  const e=document.getElementById(k);return e?e.value.trim():'';
 };
 const save=()=>{
- const d={};TXT.forEach(([k])=>{if(k!=='q8')d[k]=val(k)});
+ const d={};TXT.forEach(([k])=>{if(k==='q8')return;const g=frm.querySelector(`[data-n="${k}"]`);d[k]=g?[...g.querySelectorAll('input:checked')].map(i=>i.value):val(k)});
  SL.forEach(([id])=>{const e=document.getElementById(id);d[id]=e.value;d[id+'t']=e.dataset.t||''});
- try{localStorage.setItem('erremac-brief',JSON.stringify(d))}catch(e){}
+ try{localStorage.setItem('erremac-brief-v2',JSON.stringify(d))}catch(e){}
 };
 const load=()=>{
- let d;try{d=JSON.parse(localStorage.getItem('erremac-brief')||'null')}catch(e){}
+ let d;try{d=JSON.parse(localStorage.getItem('erremac-brief-v2')||'null')}catch(e){}
  if(!d)return;
  TXT.forEach(([k])=>{
   if(!d[k])return;const g=frm.querySelector(`[data-n="${k}"]`);
-  if(g){const vs=d[k].split(', ');g.querySelectorAll('input').forEach(i=>i.checked=vs.includes(i.value))}
+  if(g){const vs=Array.isArray(d[k])?d[k]:[];g.querySelectorAll('input').forEach(i=>i.checked=vs.includes(i.value))}
   else{const e=document.getElementById(k);if(e)e.value=d[k]}
  });
  SL.forEach(([id])=>{const e=document.getElementById(id);if(d[id])e.value=d[id];if(d[id+'t'])e.dataset.t='1'});
@@ -252,7 +252,7 @@ sendBtn.addEventListener('click',async()=>{
   const r=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({cliente:CLIENTE,respuestas})});
   const j=await r.json();
   if(!j.ok)throw new Error(j.error||'error');
-  try{localStorage.removeItem('erremac-brief')}catch(e){}
+  try{localStorage.removeItem('erremac-brief-v2')}catch(e){}
   document.body.classList.add('sent');document.getElementById('pct').textContent='100%';scrollTo({top:0,behavior:'smooth'});
  }catch(e){
   sendBtn.disabled=false;sendBtn.textContent='Enviar respuestas';
@@ -263,7 +263,7 @@ let arm=false;
 document.getElementById('clear').addEventListener('click',e=>{
  if(!arm){arm=true;e.target.textContent='¿Seguro? Toca otra vez';setTimeout(()=>{arm=false;e.target.textContent='Borrar y empezar de nuevo'},3000);return}
  frm.reset();SL.forEach(([id])=>delete document.getElementById(id).dataset.t);
- try{localStorage.removeItem('erremac-brief')}catch(err){}
+ try{localStorage.removeItem('erremac-brief-v2')}catch(err){}
  arm=false;e.target.textContent='Borrar y empezar de nuevo';msg.textContent='';render();
 });
 load();render();
